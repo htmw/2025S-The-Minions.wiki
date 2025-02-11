@@ -12,18 +12,18 @@ Many healthcare facilities face challenges in diagnosing pneumonia and brain tum
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Vaishnavi Chandrasekar (<a href="mailto:vc69888n@pace.edu">vc69888n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Christiana Heden Kothuru (<a href="mailto:ck18402n@pace.edu">ck18402n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Deepika Mothkuri (<a href="mailto:dm76158n@pace.edu">dm76158n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Vaishnavi%20Chandrasekar.jpeg" width="250"><br />Vaishnavi Chandrasekar (<a href="mailto:vc69888n@pace.edu">vc69888n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Christiana%20Heden%20Kothuru.jpeg" width="250"><br />Christiana Heden Kothuru (<a href="mailto:ck18402n@pace.edu">ck18402n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Deepika%20Mothkuri.jpeg" width="250"><br />Deepika Mothkuri (<a href="mailto:dm76158n@pace.edu">dm76158n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Greeshma Kenche (<a href="mailto:gk77964n@pace.edu">gk77964n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yucong Hu (<a href="mailto:yh40346n@pace.edu">yh40346n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Lingyi Luan (<a href="mailto:ll06128n@pace.edu">ll06128n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Greeshma%20Kenche.jpeg" width="250"><br />Greeshma Kenche (<a href="mailto:gk77964n@pace.edu">gk77964n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Yucong%20Hu.jpeg" width="250"><br />Yucong Hu (<a href="mailto:yh40346n@pace.edu">yh40346n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Lingyi%20Luan.jpeg" width="250"><br />Lingyi Luan (<a href="mailto:ll06128n@pace.edu">ll06128n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yash Bhanubhai Panchani (<a href="mailto:yp67225n@pace.edu">yp67225n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rameez Ahmed Shaik (<a href="mailto:rs26437n@pace.edu">rs26437n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Yash%20Bhanubhai%20Panchani.jpeg" width="250"><br />Yash Bhanubhai Panchani (<a href="mailto:yp67225n@pace.edu">yp67225n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Rameez%20Ahmed%20Shaik.jpeg" width="250"><br />Rameez Ahmed Shaik (<a href="mailto:rs26437n@pace.edu">rs26437n@pace.edu</a>)</td>
   </tr>
 </table>
 
