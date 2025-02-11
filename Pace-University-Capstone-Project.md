@@ -64,10 +64,10 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2025S-The-Minions/blob/main/Persona/james%20patel.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2025S-The-Minions/blob/main/Persona/raj%20aryan.png)
 <br/>
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2025S-The-Minions/blob/main/Persona/suzen%20chen.png)
 
 ***
