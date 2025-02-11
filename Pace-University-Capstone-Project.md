@@ -10,5 +10,4 @@ This system aims to assist healthcare professionals in the early detection and c
 - Binary classification (tumor/no-tumor)
 - User-friendly interface for medical professionals
 - HIPAA-compliant data handling
-- Real-time analysis and reporting
-- Integration with existing medical imaging systems
+
