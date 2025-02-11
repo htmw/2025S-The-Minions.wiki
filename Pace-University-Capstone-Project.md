@@ -1,32 +1,68 @@
-**# Welcome to the 2025S-The-Minions wiki!**
-## **Brain Tumor Classification System**
-An AI-powered medical imaging solution for automated brain tumor detection and classification.
+# Project Name - ImageMedix (Pace University Capstone Project)
 
-## **Project Overview**
-This system aims to assist healthcare professionals in the early detection and classification of brain tumors using deep learning techniques. The project focuses on developing a reliable, HIPAA-compliant tool that can analyze MRI scans and provide preliminary classifications to support medical decision-making.
+***
 
-## **Key Features**
-- Automated brain tumor detection from MRI scans
-- Binary classification (tumor/no-tumor)
-- User-friendly interface for medical professionals
-- HIPAA-compliant data handling
+## Project Description
 
-## Technical Architecture
-### Frontend
-- React.js for user interface
-- Material UI components
-- Medical imaging visualization tools
+Many healthcare facilities face challenges in diagnosing pneumonia and brain tumors quickly and accurately, often due to limited access to specialists and high workloads. Current solutions typically require separate systems to analyze different types of medical images. This leads to inefficiencies in diagnosis and delays in providing critical care. There is a need for an automated system that can efficiently classify medical images and provide preliminary diagnoses to support healthcare professionals in making timely decisions.
 
-### Backend
-- Python-based REST API
-- TensorFlow/PyTorch for ML models
-- MongoDB for data management
-- AWS for cloud infrastructure
+***
 
-## Development Timeline
-### Sprint 0 (Current)
-- Project setup and planning
-- Requirement gathering
-- Initial architecture design
+## Team Members
 
-Sprint0 Deliverables:
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Vaishnavi Chandrasekar (<a href="mailto:vc69888n@pace.edu">vc69888n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Christiana Heden Kothuru (<a href="mailto:ck18402n@pace.edu">ck18402n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Deepika Mothkuri (<a href="mailto:dm76158n@pace.edu">dm76158n@pace.edu</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Greeshma Kenche (<a href="mailto:gk77964n@pace.edu">gk77964n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yucong Hu (<a href="mailto:yh40346n@pace.edu">yh40346n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Lingyi Luan (<a href="mailto:ll06128n@pace.edu">ll06128n@pace.edu</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Yash Bhanubhai Panchani (<a href="mailto:yp67225n@pace.edu">yp67225n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rameez Ahmed Shaik (<a href="mailto:rs26437n@pace.edu">rs26437n@pace.edu</a>)</td>
+  </tr>
+</table>
+
+***
+
+
+### Languages and Tools
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+
+For icons, please refer - [Devicon](https://devicon.dev) 
+
+***
+
+## CS691 - Spring 2025 Deliverables
+
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 0 Presentation Video]() 
+<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+***
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/>
+[Persona 3]()
+
+***
