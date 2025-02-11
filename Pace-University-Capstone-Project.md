@@ -47,17 +47,17 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I) 
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospectives
 
 #### Sprint 0 Retrospectives
-[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s) (Downloadable and YouTube link)
+[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s)|(Downloadable and YouTube link)
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20The%20Minions.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20The%20Minions.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 
