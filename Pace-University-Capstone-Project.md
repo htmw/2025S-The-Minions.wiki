@@ -11,3 +11,20 @@ This system aims to assist healthcare professionals in the early detection and c
 - User-friendly interface for medical professionals
 - HIPAA-compliant data handling
 
+## Technical Architecture
+### Frontend
+- React.js for user interface
+- Material UI components
+- Medical imaging visualization tools
+
+### Backend
+- Python-based REST API
+- TensorFlow/PyTorch for ML models
+- MongoDB for data management
+- AWS for cloud infrastructure
+
+## Development Timeline
+### Sprint 0 (Current)
+- Project setup and planning
+- Requirement gathering
+- Initial architecture design
