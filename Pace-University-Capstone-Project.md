@@ -28,3 +28,5 @@ This system aims to assist healthcare professionals in the early detection and c
 - Project setup and planning
 - Requirement gathering
 - Initial architecture design
+
+Sprint0 Deliverables:
