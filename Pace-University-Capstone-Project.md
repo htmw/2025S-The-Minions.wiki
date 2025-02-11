@@ -46,9 +46,14 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ## CS691 - Spring 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() 
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I) 
 <br />1a. [View Deliverable 0 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+### Retrospectives
+
+#### Sprint 0 Retrospectives
+[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s) (Downloadable and YouTube link)
 
 ### Team Working Agreement
 
