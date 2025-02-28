@@ -43,9 +43,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ## CS691 - Spring 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I) 
- - Alternative: [Download Compressed Version](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
-
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I)|[Download Deliverable 0 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
@@ -53,8 +51,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ### Retrospectives
 
 #### Sprint 0 Retrospectives
-[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s)|(Downloadable and YouTube link)
- - Alternative: [Download Compressed Version](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Retrospective%20Video_Compressed.mp4)
+[Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s)|[Download Sprint 0 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Retrospective%20Video_Compressed.mp4)
 
 ### Team Working Agreement
 
