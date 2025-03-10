@@ -52,6 +52,8 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 #### Sprint 0 Retrospectives
 [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s)|[Download Sprint 0 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Retrospective%20Video_Compressed.mp4)
+#### Sprint 1 Retrospectives
+[Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vL39qxzTE6U)
 
 ### Team Working Agreement
 
