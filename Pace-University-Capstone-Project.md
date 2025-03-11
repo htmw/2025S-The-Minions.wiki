@@ -6,6 +6,8 @@
 
 Many healthcare facilities face challenges in diagnosing pneumonia and brain tumors quickly and accurately, often due to limited access to specialists and high workloads. Current solutions typically require separate systems to analyze different types of medical images. This leads to inefficiencies in diagnosis and delays in providing critical care. There is a need for an automated system that can efficiently classify medical images and provide preliminary diagnoses to support healthcare professionals in making timely decisions.
 
+[Read Project Description](https://www.youtube.com/watch?v=Rjx-vDbo98I)|[Download Project Description](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
+
 ***
 
 ## Team Members
@@ -47,6 +49,11 @@ For icons, please refer - [Devicon](https://devicon.dev)
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I)|[Download Deliverable 1 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo Video 1]() | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Demo Video 1</a>
+<be />2d. [Code]()
 
 ### Retrospectives
 
@@ -55,6 +62,11 @@ For icons, please refer - [Devicon](https://devicon.dev)
 #### Sprint 1 Retrospectives
 [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vL39qxzTE6U)
 
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Completed Tasks]()
+2. [Sprint 2 Burndown Chart and Completed Tasks]()
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20The%20Minions.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20The%20Minions.docx">Download Team Working Agreement as Word Document</a>
@@ -62,6 +74,11 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ***
 
 ## Additional Project Artifacts
+### Architecture Diagram
+
+[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+
+***
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2025S-The-Minions/blob/main/Persona/james%20patel.png)
@@ -71,3 +88,10 @@ For icons, please refer - [Devicon](https://devicon.dev)
 [Persona 3](https://github.com/htmw/2025S-The-Minions/blob/main/Persona/suzen%20chen.png)
 
 ***
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
