@@ -53,14 +53,14 @@ For icons, please refer - [Devicon](https://devicon.dev)
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo Video 1]() | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Demo Video 1</a>
-<be />2d. [Code]()
+<br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
 ### Retrospectives
 
 #### Sprint 0 Retrospectives
 [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=n9kPp5SZNRQ&t=21s)|[Download Sprint 0 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Retrospective%20Video_Compressed.mp4)
 #### Sprint 1 Retrospectives
-[Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vL39qxzTE6U)
+[Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vL39qxzTE6U) |[Download Sprint 1 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Retrospective%20Video_Compressed.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
