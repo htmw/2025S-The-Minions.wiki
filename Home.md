@@ -73,7 +73,6 @@ For icons, please refer - [Devicon](https://devicon.dev)
 ***
 
 ## Additional Project Artifacts
-### Architecture Diagram
 
 [Conceptual Architecture Diagram](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/architecture%20diagram.png)
 <br />[Sequence Diagram](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/sequence%20diagram.png)
