@@ -6,7 +6,7 @@
 
 Many healthcare facilities face challenges in diagnosing pneumonia and brain tumors quickly and accurately, often due to limited access to specialists and high workloads. Current solutions typically require separate systems to analyze different types of medical images. This leads to inefficiencies in diagnosis and delays in providing critical care. There is a need for an automated system that can efficiently classify medical images and provide preliminary diagnoses to support healthcare professionals in making timely decisions.
 
-[Read Project Description](https://www.youtube.com/watch?v=Rjx-vDbo98I)|[Download Project Description](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
+[Read Project Description](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Project%20Description/Project%20Description.pdf)|[Download Project Description](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Project%20Description/Project%20Description.docx)
 
 ***
 
@@ -64,8 +64,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]()
-2. [Sprint 2 Burndown Chart and Completed Tasks]()
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%201%20Completed.pdf) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/Burndown%20chart%20sprint%201.png)
 
 ### Team Working Agreement
 
@@ -93,7 +92,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
+[View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
