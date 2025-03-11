@@ -49,10 +49,10 @@ For icons, please refer - [Devicon](https://devicon.dev)
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=Rjx-vDbo98I)|[Download Deliverable 1 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
+2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=U0lZxBYHUKg)|[Download Deliverable 1 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint0/Sprint0_Compressed.mp4)
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo Video 1]() | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Demo Video 1</a>
+<br />2c. [Watch Demo Video 1](https://www.youtube.com/watch?v=gvlbioCs9q8) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Demo Video 1</a>
 <br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
 ### Retrospectives
