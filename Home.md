@@ -50,14 +50,14 @@ For icons, please refer - [Devicon](https://devicon.dev)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=U0lZxBYHUKg)|[Download Deliverable 1 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint1/Presentation_Sprint1_Compressed.mp4)
-<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%201/The%20minions%20Sprint%201.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%201/The%20minions%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo Video 1](https://www.youtube.com/watch?v=gvlbioCs9q8) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint1/ApplicationDemo-Sprint1.mp4">Download Demo Video 1</a>
 <br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
 3. [Watch Deliverable 2 Presentation Video](https://youtu.be/fYw0mzEZt4A?si=Y6CwBhiBMQKG9OtC)|[Download Deliverable 2 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint2/Sprint2%20Presentation_compressed.mp4)
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%200/The%20minions%20Sprint%200.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo Video 2](https://youtu.be/XPqy334Aymk?si=BgVEniugXG52hPZw) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint2/Sprint2%20_Demo.mp4">Download Demo Video 2</a>
 <br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
@@ -74,7 +74,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%201%20Completed.pdf) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/Burndown%20chart%20sprint%201.png)
 
-2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%201%20Completed.pdf) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/Burndown%20chart%20sprint%201.png)
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%202%20Completed.pdf) | [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/burndown%20chart%20Sprint%202.png
 
 ### Team Working Agreement
 
@@ -105,3 +105,5 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 ### Application Test Cases
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
+
+[View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
