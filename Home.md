@@ -62,7 +62,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 #### Sprint 1 Retrospectives
 [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vL39qxzTE6U) |[Download Sprint 1 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint1/Retro_Sprint1_Compressed.mp4)
 #### Sprint 2 Retrospectives
-[Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=HIVpfKvf12U) |[Download Sprint 2 Retrospective Video](Documents/Videos/Sprint2/Sprint2 Demo_compressed.mp4)
+[Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=HIVpfKvf12U) |[Download Sprint 2 Retrospective Video](https://github.com/htmw/2025S-The-Minions/blob/f5231822ff75b8a43cd0db98a064295ef1901b0e/Documents/Videos/Sprint2/Srpint2_Retro_compressed.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
