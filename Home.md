@@ -84,7 +84,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%202%20Completed.pdf) | [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/burndown%20chart%20Sprint%202.png)
 
-3. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%202%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/burndown%20chart%20Sprint%202.png)
+3. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Sprint%203%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/burndown%20chart%203.png)
 
 ### Team Working Agreement
 
@@ -118,4 +118,4 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
 
-[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Test%20Cases%202.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Test%20Case%203%20.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Test%20Case%203.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
