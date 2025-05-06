@@ -75,8 +75,6 @@ Many healthcare facilities face challenges in diagnosing pneumonia and brain tum
   </div>
 </div>
 
-For additional icons, please refer to [Devicon](https://devicon.dev) 
-
 ***
 
 ## 📊 Deliverables
