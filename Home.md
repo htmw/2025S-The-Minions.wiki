@@ -51,6 +51,20 @@ Many healthcare facilities face challenges in diagnosing pneumonia and brain tum
 </table>
 
 ***
+## Application Demo
+[Watch Demo Video](https://www.youtube.com/watch?v=mApx7D96XhA) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint3/Sprint3_Demo_compressed.mp4">Download Demo Video</a>
+
+## Application Manual
+### User Manual
+[View User Manual](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20User%20Manual.pdf) | [Download User Manual](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20User%20Manual.docx)
+### Deployment Manual
+[View Deployment Manual](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20deployment%20Manual.pdf) | [Download Deployment Manual](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20deployment%20Manual.docx)
+### API Documentation
+[View API Documentation](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20API%20Documentation.pdf)
+[Download API Documentation](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/ImageMedix%20API%20Documentation.docx)
+### Technical Paper
+[View Technical Paper](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Technical%20Paper%20ImageMedix.pdf) | 
+[Download Technical Paper](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Technical%20Paper%20ImageMedix.docx)
 
 ## 🛠️ Technologies
 
