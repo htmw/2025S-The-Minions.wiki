@@ -39,16 +39,16 @@ Many healthcare facilities face challenges in diagnosing pneumonia and brain tum
 ## 👥 Team Members
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Vaishnavi%20Chandrasekar.jpeg" width="250"><br />Vaishnavi Chandrasekar<br /><i>Frontend Developer</i><br />(<a href="mailto:vc69888n@pace.edu">vc69888n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Christiana%20Heden%20Kothuru.jpeg" width="250"><br />Christiana Heden Kothuru<br /><i>Backend Developer</i><br />(<a href="mailto:ck18402n@pace.edu">ck18402n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Vaishnavi%20Chandrasekar.jpeg" width="250"><br />Vaishnavi Chandrasekar<br /><i>ML Engineer</i><br />(<a href="mailto:vc69888n@pace.edu">vc69888n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Christiana%20Heden%20Kothuru.jpeg" width="250"><br />Christiana Heden Kothuru<br /><i>ML Engineer</i><br />(<a href="mailto:ck18402n@pace.edu">ck18402n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Deepika%20Mothkuri.jpeg" width="250"><br />Deepika Mothkuri<br /><i>ML Engineer</i><br />(<a href="mailto:dm76158n@pace.edu">dm76158n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Greeshma%20Kenche.jpeg" width="250"><br />Greeshma Kenche<br /><i>Frontend Developer</i><br />(<a href="mailto:gk77964n@pace.edu">gk77964n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Greeshma%20Kenche.jpeg" width="250"><br />Greeshma Kenche<br /><i>ML Engineer</i><br />(<a href="mailto:gk77964n@pace.edu">gk77964n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Yucong%20Hu.jpeg" width="250"><br />Yucong Hu<br /><i>Backend Developer</i><br />(<a href="mailto:yh40346n@pace.edu">yh40346n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Lingyi%20Luan.jpeg" width="250"><br />Lingyi Luan<br /><i>Project Manager</i><br />(<a href="mailto:ll06128n@pace.edu">ll06128n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Yash%20Bhanubhai%20Panchani.jpeg" width="250"><br />Yash Bhanubhai Panchani<br /><i>DevOps Engineer</i><br />(<a href="mailto:yp67225n@pace.edu">yp67225n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Rameez%20Ahmed%20Shaik.jpeg" width="250"><br />Rameez Ahmed Shaik<br /><i>ML Engineer</i><br />(<a href="mailto:rs26437n@pace.edu">rs26437n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Lingyi%20Luan.jpeg" width="250"><br />Lingyi Luan<br /><i>Backend Developer</i><br />(<a href="mailto:ll06128n@pace.edu">ll06128n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Yash%20Bhanubhai%20Panchani.jpeg" width="250"><br />Yash Bhanubhai Panchani<br /><i>Frontend Developer</i><br />(<a href="mailto:yp67225n@pace.edu">yp67225n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-The-Minions/raw/main/Team%20Members/Rameez%20Ahmed%20Shaik.jpeg" width="250"><br />Rameez Ahmed Shaik<br /><i>Frontend Developer</i><br />(<a href="mailto:rs26437n@pace.edu">rs26437n@pace.edu</a>)</td>
   </tr>
 </table>
 
