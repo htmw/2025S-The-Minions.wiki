@@ -74,7 +74,7 @@ For icons, please refer - [Devicon](https://devicon.dev)
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%201%20Completed.pdf) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/Burndown%20chart%20sprint%201.png)
 
-2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%202%20Completed.pdf) | [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/burndown%20chart%20Sprint%202.png
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/User%20Stories/Sprint%202%20Completed.pdf) | [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-The-Minions/blob/main/Diagrams/burndown%20chart%20Sprint%202.png)
 
 ### Team Working Agreement
 
