@@ -12,6 +12,8 @@
 - [Project Description](#project-description)
 - [Team Members](#team-members)
 - [Technologies](#technologies)
+- [Application Demo](#application-demo)
+- [Application Manual](#application-manual)
 - [Deliverables](#deliverables)
   - [Sprint Reviews](#sprint-reviews)
   - [Retrospectives](#retrospectives)
