@@ -79,11 +79,6 @@ Many healthcare facilities face challenges in diagnosing pneumonia and brain tum
 
 ## 📊 Deliverables
 
-### Sprint Timeline
-<div align="center">
-  <img src="https://via.placeholder.com/800x100/0d1117/ffffff?text=Project+Timeline:+Sprint+0+(Jan+15-29)+→+Sprint+1+(Jan+30-Feb+12)+→+Sprint+2+(Feb+13-Mar+5)+→+Sprint+3+(Mar+6-Apr+30)" alt="Project Timeline">
-</div>
-
 ### Sprint Reviews
 
 #### 🎬 Sprint 0
