@@ -56,14 +56,14 @@ For icons, please refer - [Devicon](https://devicon.dev)
 <br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
 3. [Watch Deliverable 2 Presentation Video](https://youtu.be/fYw0mzEZt4A?si=Y6CwBhiBMQKG9OtC)|[Download Deliverable 2 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint2/Sprint2%20Presentation_compressed.mp4)
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo Video 2](https://youtu.be/XPqy334Aymk?si=BgVEniugXG52hPZw) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint2/Sprint2%20_Demo.mp4">Download Demo Video 2</a>
-<br />2d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%202/Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Demo Video 2](https://youtu.be/XPqy334Aymk?si=BgVEniugXG52hPZw) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint2/Sprint2%20_Demo.mp4">Download Demo Video 2</a>
+<br />3d. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
 
 4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=ypG5oeLi-eM)|[Download Deliverable 3 Presentation Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint3/Sprint3_Presentation_compressed.mp4)
-<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%203/Sprint%203.pdf)
-<br />4b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/PPT/Sprint%203/Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-The-Minions/blob/4e37f5a5b0c5c68173c9d6c97fd087b651748604/Documents/PPT/Sprint3/Sprint3_The-Minions_Presentation.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/4e37f5a5b0c5c68173c9d6c97fd087b651748604/Documents/PPT/Sprint3/Sprint3_The-Minions_Presentation.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch Demo Video 3](https://www.youtube.com/watch?v=mApx7D96XhA) | <a id="raw-url" href="https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint3/Sprint3_Demo_compressed.mp4">Download Demo Video 3</a>
 <br />4d. [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=GGCUpaiqtJ8) |[Download Sprint 3 Planning Video](https://github.com/htmw/2025S-The-Minions/blob/main/Documents/Videos/Sprint3/Sprint3_Planning_compressed.mp4)
 <br />4e. [Code](https://github.com/htmw/2025S-The-Minions/tree/main/code)
